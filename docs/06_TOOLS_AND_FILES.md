@@ -44,6 +44,15 @@ Rules that crash or spoil things when broken:
 
 **traffic.json** is the format of the traffic planner of Custom Shaders Patch: lanes with points about every 3 m on the road height, priority, speed zones. See `traffic.py`.
 
+## Tools of this repository
+
+| Tool | What it does |
+|---|---|
+| `roadkit/new.py` | makes the folder for a new road |
+| `roadkit/getkit.py` | downloads and checks the building kit |
+| `roadkit/heightcheck.py` | reads real heights at a point in ten other countries |
+| `roadkit/share.py` | prepares a lesson for everybody and checks it for private data |
+
 ## The tools
 
 All in `roadkit/circle/`, copied into every new road folder as `circle/`. Run from the road folder: `python -W ignore circle/x.py`.
