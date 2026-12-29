@@ -1,28 +1,40 @@
 # Real roads for Assetto Corsa, built by Claude
 
-Give this page to Claude, name a real road, and it builds a drivable Assetto Corsa track of it: measured heights, real width, houses, forest, guardrails, signs, junctions, traffic lanes, replay cameras and a server pack.
+Pick a real road in Slovenia. Claude builds it as a track you can drive in Assetto Corsa. You don't need to know how to make mods or write code.
 
-It comes from the [Idrija circle](https://www.reddit.com/r/assettocorsa/comments/1ytoa7c/i_built_120_km_of_real_slovenian_mountain_roads/), a free map of 120 km of real Slovenian mountain roads ([video](https://youtu.be/l1pkH5vAWk8)). These are the same tools.
+Made with the same tools as the [Idrija circle](https://www.reddit.com/r/assettocorsa/comments/1ytoa7c/i_built_120_km_of_real_slovenian_mountain_roads/), a free 120 km map of real mountain roads ([video](https://youtu.be/l1pkH5vAWk8)).
 
-## How to use it (for people)
+## What you need
 
-1. Install [Claude Code](https://claude.com/claude-code) on a Windows PC. The normal chat is not enough: Claude has to run programs on your computer.
-2. Open it in an empty folder and write, with your own road:
+- A Windows PC with 32 GB of memory and about 30 GB of free space
+- Assetto Corsa with Content Manager and Custom Shaders Patch (0.2.11 or newer)
+- The Claude desktop app and a Claude plan that includes **Claude Code**
+
+## How to make your road
+
+**Step 1.** Install the [Claude desktop app](https://claude.com/download), sign in and open the **Code** tab. The normal chat can't do this, because it can't build files on your PC.
+
+**Step 2.** Make a new empty folder, for example `my road`, and choose it in the Code tab.
+
+**Step 3.** Copy this message, change the two places, and send it:
 
 ```
-Read https://github.com/Monomas11/real-roads-assetto-corsa and build me the road from Bovec to the Vršič pass for Assetto Corsa.
+Read https://github.com/Monomas11/real-roads-assetto-corsa and build me the road from Črni Vrh to Zadlog for Assetto Corsa.
 ```
 
-3. Claude asks before it downloads or installs things. Say yes, and let it work.
-4. Drive the track and tell Claude in your own words what feels wrong. **This is what makes a road really good.**
+**Step 4.** Claude asks before it installs or downloads things. Read what it asks, and allow it if you agree. Then let it work and leave the PC on.
 
-**You need:** Windows, 32 GB of memory or more, about 30 GB free for a 20 km road, Assetto Corsa with Content Manager and Custom Shaders Patch 0.2.11 or newer.
+**Step 5.** When Claude says the track is installed, start Assetto Corsa and drive it.
 
-**Where it works:** ready to use in **Slovenia**. The heights, aerial photos and forest data come from Slovenian public services. In other countries Claude first has to connect that country's public data. That is extra work, has not been tried yet, and only gives good results where free height data with about 1 m detail exists.
+**Step 6.** Tell Claude what is wrong, in normal words. For example: "the road is too narrow after the church" or "there is a bump at the bridge". Claude fixes it and you drive again. This step makes the track really good.
 
-**What to expect:** the first automatic version takes under an hour for 10 km and already looks good in the forest. Villages, signs, rails and painted lines are guesses until Claude has compared the road with Street View, which takes 1-2 hours for 10 km. Start with a short road of 3-5 km: a long one uses a lot of your Claude plan. A track is a very good start, not a finished copy of reality, until somebody has driven it and said what is wrong.
+## Good to know
 
-**Free, not for sale:** see [LICENSE.md](LICENSE.md). You may share your track for free if you name the sources (`CREDITS.txt` is put into every zip).
+- **Start short.** Choose 3 to 5 km first. Long roads take hours and use a lot of your Claude plan.
+- **Only Slovenia works right away.** Other countries need different map data, and nobody has tried that yet.
+- **The first version is not perfect.** Houses, signs and guardrails are partly guesses until Claude has compared the road with Street View. If you don't see that happen, write: "Now do the Street View survey."
+- **If something stops or fails,** tell Claude: "Continue where you stopped", or paste the error message.
+- **Share it for free, don't sell it.** Keep the file `CREDITS.txt` with the track. Details are in [LICENSE.md](LICENSE.md).
 
 ---
 
