@@ -1,0 +1,13 @@
+Keep this file with the track.  Free, for non-commercial use only (CC BY-NC-SA 4.0, the licence of the building kit).
+
+Terrain and road surface: LiDAR data of the Republic of Slovenia, ARSO / GURS (Geodetska uprava RS), CC BY 4.0. Changed: cut, smoothed and turned into a 3D model.
+Road widths and land cover: measured on the official aerial photos of GURS (Geodetska uprava RS), CC BY 4.0.
+Buildings, roads, side roads, streams, forest outlines: based on OpenStreetMap data, (c) OpenStreetMap contributors, Open Database License (ODbL), https://www.openstreetmap.org/copyright
+Route: OSRM (project-osrm.org), based on OpenStreetMap data.
+Tree species: forest stand data, Zavod za gozdove Slovenije (Slovenia Forest Service), https://prostor.zgs.gov.si/
+Distant hills: public elevation tiles (SRTM, Terrain Tiles on AWS).
+Leaf pictures: ambientCG (CC0). Twigs and beech leaves: Poly Haven (CC0). Spruces: "high-res tree textures" by rubberduck, OpenGameArt (CC0).
+Tools and building kit: https://github.com/Monomas11/real-roads-assetto-corsa
+Sounds: made by calculation, no recordings.
+
+The track contains no cars, models or pictures of Assetto Corsa or of other tracks. Signs and names only show what stands along the real road; the track is not connected with any company or municipality.

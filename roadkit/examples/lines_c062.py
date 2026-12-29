@@ -1,0 +1,3 @@
+# road lines km 62-64 after Street View (July 2024) and the aerial photo: dashed edge lines, solid centre, short dashed gaps at drives and the junction
+C=[(62000,62504,'solid'),(62504,62509,'none'),(62509,62541,'solid'),(62541,62550,'none'),(62550,62597,'solid'),(62597,62640,'none'),(62640,62663,'solid'),(62663,62677,'none'),(62677,62698,'solid'),(62698,62710,'none'),(62710,62750,'solid'),(62750,62762,'none'),(62762,63178,'solid'),(63178,63187,'none'),(63187,63349,'solid'),(63349,63358,'none'),(63358,64000,'solid')]
+E=[(62000,62503,-1,'dash'),(62503,62516,-1,'none'),(62516,62619,-1,'dash'),(62619,62640,-1,'none'),(62640,64000,-1,'dash'),(62000,64000,1,'dash')]
