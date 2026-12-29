@@ -129,7 +129,13 @@ After changes: sections -> `final.sh` -> `install.py`. A change of the version n
 | only signs or walls | `SEC=cXXX python circle/things.py`, then `rails`, `clearlane`, `hard` run again in the full `section.sh` before the end, `final.sh` |
 | `ext_config.ini`, starts in `road.json` | `final.sh` |
 
+## Last step: give back what you learned
+
+See `CONTRIBUTING.md`, "For Claude". Note faults and cures in `survey/NOTES.md` while you work, then this takes minutes.
+
 ## Other countries
+
+Which countries have the data, with tested sources: `docs/08_COUNTRIES.md`.
 
 `new.py` stops outside Slovenia, because these sources are Slovenian:
 | What | Tool | Replace by |
